@@ -1,0 +1,1 @@
+© Mr.Mirmakhmudov 2025
